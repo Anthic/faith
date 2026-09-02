@@ -4,5 +4,4 @@ dist
 .neon
 
 .vercel
-.env
-.env*
+config.bat
